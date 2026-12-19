@@ -1,0 +1,2 @@
+唐诗、宋诗与宋词来自 https://github.com/chinese-poetry/chinese-poetry
+数据保留题名或词牌、作者与正文段落。许可见 LICENSE。
