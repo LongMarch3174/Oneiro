@@ -47,7 +47,7 @@ pnpm run build
 
 ## 来源与致谢
 
-本项目的源码主要来自 [zzhorc/Oneiro](https://github.com/zzhorc/Oneiro)，在其基础上增加了本地诗词库、居中搜索、传统色板和互动背景，并调整了收藏夹与常用网站布局。原项目采用 [MIT 许可证](LICENSE)。
+本项目的源码主要来自 [zzhorc/Oneiro](https://github.com/zzhorc/Oneiro)，在其基础上增加了本地诗词库、居中搜索、传统色板和互动背景，并调整了收藏夹与常用网站布局。上游源码保留原有的 MIT 许可证。LongMarch3174 的原创部分采用 MIT + NO CLAUDE 许可证（MITNC-1.0）。两份许可文本均见 [LICENSE](LICENSE)。
 
 将中国传统色、动态背景和古典诗词结合在新标签页中的设计创意来自 [几枝（liminalpurr/jizhi）](https://github.com/liminalpurr/jizhi)。
 
