@@ -1,5 +1,7 @@
 # Oneiro
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Oneiro 是一款面向 Microsoft Edge 的中文新标签页扩展。打开新标签页时，可以读一句诗、搜索网页，或直接打开收藏夹和常用网站。诗词、传统色和背景动画都随扩展保存在本地。
 
 ## 使用新标签页
